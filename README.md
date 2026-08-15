@@ -3,6 +3,7 @@
 Páginas públicas exigidas pelas lojas de aplicativos (Google Play e App Store).
 
 - [Política de Privacidade](https://gabriellindo.github.io/udikey-legal/privacidade.html)
+- [Suporte](https://gabriellindo.github.io/udikey-legal/suporte.html)
 
 ## De onde vem o texto
 
@@ -13,6 +14,7 @@ está na loja e o que está no aplicativo nunca se desencontram.
 Para atualizar depois de mudar o texto no app:
 
     node scripts/gerar-politica-html.cjs > privacidade.html
+    node scripts/gerar-suporte-html.cjs  > suporte.html
 
 e republique este repositório.
 
